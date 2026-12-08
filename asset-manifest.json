@@ -1,27 +1,27 @@
 {
   "files": {
-    "main.css": "/static/css/main.18c476ba.css",
-    "main.js": "/static/js/main.5f0bcdb6.js",
-    "static/js/415.4d6acbeb.chunk.js": "/static/js/415.4d6acbeb.chunk.js",
-    "static/js/787.1ed0c42c.chunk.js": "/static/js/787.1ed0c42c.chunk.js",
-    "static/media/CV 2024.pdf": "/static/media/CV 2024.363cef88386662d7eef6.pdf",
-    "static/media/rickandmorty.png": "/static/media/rickandmorty.9b17a0f0f39527cc2e3a.png",
-    "static/media/about.png": "/static/media/about.9d3c8104dd441a0f152f.png",
-    "static/media/guardiaEscolar.png": "/static/media/guardiaEscolar.e0b584886583b9e4072e.png",
-    "static/media/cscGo.png": "/static/media/cscGo.c64b6e00e8e94151b54b.png",
-    "static/media/home-main.png": "/static/media/home-main.ca4651efac402ff5f87e.png",
-    "static/media/cv-trimmed.jpg": "/static/media/cv-trimmed.4e3851569dd41e070df5.jpg",
-    "static/media/home-bg.jpg": "/static/media/home-bg.dc52d5d40a40b13154b0.jpg",
-    "static/media/logo.png": "/static/media/logo.a137c664968723359b48.png",
-    "static/media/pre.svg": "/static/media/pre.d4812f51c8c80976eaab.svg",
-    "index.html": "/index.html",
-    "main.18c476ba.css.map": "/static/css/main.18c476ba.css.map",
-    "main.5f0bcdb6.js.map": "/static/js/main.5f0bcdb6.js.map",
-    "415.4d6acbeb.chunk.js.map": "/static/js/415.4d6acbeb.chunk.js.map",
-    "787.1ed0c42c.chunk.js.map": "/static/js/787.1ed0c42c.chunk.js.map"
+    "main.css": "./static/css/main.260c56d7.css",
+    "main.js": "./static/js/main.41fc4dd3.js",
+    "static/js/415.4d6acbeb.chunk.js": "./static/js/415.4d6acbeb.chunk.js",
+    "static/js/787.1ed0c42c.chunk.js": "./static/js/787.1ed0c42c.chunk.js",
+    "static/media/CV 2024.pdf": "./static/media/CV 2024.363cef88386662d7eef6.pdf",
+    "static/media/rickandmorty.png": "./static/media/rickandmorty.9b17a0f0f39527cc2e3a.png",
+    "static/media/about.png": "./static/media/about.9d3c8104dd441a0f152f.png",
+    "static/media/guardiaEscolar.png": "./static/media/guardiaEscolar.e0b584886583b9e4072e.png",
+    "static/media/cscGo.png": "./static/media/cscGo.c64b6e00e8e94151b54b.png",
+    "static/media/home-main.png": "./static/media/home-main.ca4651efac402ff5f87e.png",
+    "static/media/cv-trimmed.jpg": "./static/media/cv-trimmed.4e3851569dd41e070df5.jpg",
+    "static/media/home-bg.jpg": "./static/media/home-bg.dc52d5d40a40b13154b0.jpg",
+    "static/media/logo.png": "./static/media/logo.a137c664968723359b48.png",
+    "static/media/pre.svg": "./static/media/pre.d4812f51c8c80976eaab.svg",
+    "index.html": "./index.html",
+    "main.260c56d7.css.map": "./static/css/main.260c56d7.css.map",
+    "main.41fc4dd3.js.map": "./static/js/main.41fc4dd3.js.map",
+    "415.4d6acbeb.chunk.js.map": "./static/js/415.4d6acbeb.chunk.js.map",
+    "787.1ed0c42c.chunk.js.map": "./static/js/787.1ed0c42c.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.18c476ba.css",
-    "static/js/main.5f0bcdb6.js"
+    "static/css/main.260c56d7.css",
+    "static/js/main.41fc4dd3.js"
   ]
 }
