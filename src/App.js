@@ -20,6 +20,12 @@ import "bootstrap/dist/css/bootstrap.min.css";
 function App() {
   const [load, upadateLoad] = useState(true);
 
+  // GitHub Pages sirve este repo de proyecto en /portfolio/; el dominio
+  // personalizado (jhibram.is-a.dev) lo sirve en la raíz.
+  const basename = /^\/portfolio(\/|$)/.test(window.location.pathname)
+    ? "/portfolio"
+    : "/";
+
   useEffect(() => {
     const timer = setTimeout(() => {
       upadateLoad(false);
@@ -29,7 +35,7 @@ function App() {
   }, []);
 
   return (
-    <Router>
+    <Router basename={basename}>
       <Preloader load={load} />
       <div className="App" id={load ? "no-scroll" : "scroll"}>
         <Navbar />
